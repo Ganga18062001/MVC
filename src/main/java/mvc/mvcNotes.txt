@@ -1,0 +1,79 @@
+MVC stands for:
+
+M – Model
+V – View (Screen)
+C – Controller (Backend)
+
+Real-Life Example
+
+Imagine an ATM:
+
+View → ATM screen where you interact.
+
+Controller → Processes your button presses and requests.
+
+Model → Bank server and database that verify
+your account and update your balance.
+-----------design pattern------------------
+
+-A Design Pattern is a  reusable solution
+to a commonly occurring software design problem.
+
+=> Example are :
+
+1)Singleton design pattern
+2)Factory method design pattern
+3)DAO design pattern
+4)MVC design pattern etc.
+
+-------------------MVC design pattern--------------------------
+
+M - Model (Used for store data ) (Java class)
+V - View  (Used for frontend) (React , HTML , angular)
+C - Controller (Used for Backend ) (Servlet )
+
+-Mvc design pattern separates the different concerns i.e
+"Data layer","Presentation Layer" and "Business layer"
+in order to develop organized amd modular java application.
+
+--------------------------------------------------------------------
+Steps how to create spring first web-mvc program:-
+
+1)Create maven project.
+2)Provide "spring-webmvc" dependency in pom.xml file.
+3)Configure "DispacherServalet" class in web.xml file or java file.
+4)Create "Spring confirgation file"
+5)Configure the handler mapping class in spring configuration file.
+-> HandlerMapping <interface>
+-> BeanNameUrlHandlerMapping
+-> RequestMappingHandlerMapping (default)
+6)Create controller((CReate java class and annptation with @Controller)
+7)Create handler method in the controller and return ModelAndView object
+8)Configure ViewResolver in spring confirgation file
+9) Create view page to be returned
+10) Scan the package in spring confirgation file
+
+-----------Architecture of mvc design pattern--------------
+
+
+| Feature      | Tomcat                                 | javax.servlet                                 |
+| ------------ | -------------------------------------- | --------------------------------------------- |
+| What is it?  | A web server and Servlet container     | A Java package containing Servlet API classes |
+| Purpose      | Runs Java web applications             | Provides classes/interfaces to write Servlets |
+| Example      | Apache Tomcat 9                        | `javax.servlet.http.HttpServlet`              |
+| Developed by | Apache Software Foundation             | Oracle (Java EE), now Eclipse Foundation      |
+| Required for | Deploying and running web applications | Writing servlet code                          |
+
+
+----------------tomcat archiitechure--------------------------------------------------------------------------
+               Browser
+                  |
+               HTTP Request
+                  |
+               Tomcat
+                  |
+               Servlet
+                  |
+               HTTP Response
+                  |
+               Browser

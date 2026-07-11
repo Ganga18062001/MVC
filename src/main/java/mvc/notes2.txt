@@ -1,0 +1,73 @@
+
+-It is way to organize the code in our application.
+-------spring mvc --------------
+-spring mvc is sub framework of spring framework which is used to
+build a web application.
+
+-it is build on the top of servlet api.
+
+-it follow the model-view-controller design pattern.
+
+-It implements all the basic features of core spring framework
+like dependency injection,inversion of control.
+
+-----------why spring mvc-----------------
+
+1)Separate each role model , view , controller etc.
+
+2)powerful configuration
+
+3)It is sub framework of spring framework .use of spring core
+features like IOC ets.
+
+4)Rapid application development.
+
+5)Spring MVC is flexible,easy to test and much features.
+
+--------------spring mvc architecture----------------------------------------------------
+
+                                    Client (Browser)
+                                          │
+                                    HTTP Request
+                                          │
+                                          ▼
+                                DispatcherServlet
+                            (Front Controller)
+                                          │
+                          ┌───────────────┴───────────────┐
+                          │                               │
+                          ▼                               ▼
+                  HandlerMapping                 HandlerAdapter
+                          │                               │
+                          └───────────────┬───────────────┘
+                                          ▼
+                                    Controller
+                                          │
+                              Calls Service Layer
+                                          │
+                                          ▼
+                                    Service Class
+                                          │
+                              Calls Repository/DAO
+                                          │
+                                          ▼
+                                   Database (DB)
+                                          ▲
+                                          │
+                                    Model/Data
+                                          │
+                                          ▼
+                                    Controller
+                                          │
+                            Returns ModelAndView
+                                          │
+                                          ▼
+                                     ViewResolver
+                                          │
+                                          ▼
+                                   JSP/Thymeleaf
+                                          │
+                                    HTTP Response
+                                          │
+                                          ▼
+                                     Client (Browser)
